@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gradient Cards</title>
+  <link rel="stylesheet" href="Test3.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card red">
+      <div class="circle"><h2>1</h2></div>
+      <h3>Engineer CPP</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+      <button>HTML5</button>
+    </div>
+    <div class="card purple">
+      <div class="circle"><h2>2</h2></div>
+      <h3>Engineer CPP</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+      <button>CSS3</button>
+    </div>
+    <div class="card blue">
+      <div class="circle"><h2>3</h2></div>
+      <h3>Engineer CPP</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+      <button>HTML5</button>
+    </div>
+    <div class="card green">
+      <div class="circle"><h2>4</h2></div>
+      <h3>Engineer CPP</h3>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+      <button>CSS3</button>
+    </div>
+  </div>
+</body>
+</html>
